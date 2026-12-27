@@ -707,6 +707,12 @@
         card.setAttribute('data-offset', abs <= 3 ? String(offset) : 'hidden');
         card.classList.toggle('is-active', offset === 0);
         card.setAttribute('aria-hidden', abs > 3 ? 'true' : 'false');
+
+        // Preload center + immediate neighbors so switching slides feels instant
+        const v = card.querySelector('video');
+        if (v) {
+          v.preload = abs <= 1 ? 'auto' : 'metadata';
+        }
       });
 
       if (reelsCounter) {

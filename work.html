@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=3">
-  <link rel="stylesheet" href="agencia.css?v=9">
+  <link rel="stylesheet" href="agencia.css?v=10">
 </head>
 <body>
   <canvas id="sequence" role="img" aria-label="Scroll-driven animation background"></canvas>
@@ -373,57 +373,138 @@
         </button>
 
         <div class="reels-deck" id="reels-deck">
-          <article class="reel-card reel-card--embed" data-reel-index="0" data-title="Video Edit 01" data-drive-id="1ewtwGglV5RHCLSQlWqDqgpiSsbOgwYCe">
-            <img class="reel-card__poster" src="videos/posters/01.jpg" alt="Video Edit 01" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="0" data-title="Video Edit 01">
+            <video class="reel-card__video" src="videos/web/01-video-1.mp4#t=0.1" preload="auto" poster="videos/posters/01.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">01</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="1" data-title="Video Edit 02" data-drive-id="1rMOS5cUEkvaAcfaDj9jyHvDIfjllZMvC">
-            <img class="reel-card__poster" src="videos/posters/02.jpg" alt="Video Edit 02" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="1" data-title="Video Edit 02">
+            <video class="reel-card__video" src="videos/web/02-video-2.mp4#t=0.1" preload="metadata" poster="videos/posters/02.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">02</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="2" data-title="Video Edit 03" data-drive-id="17HCxqJ_freJYvRgKLgXdEraV0QpRGR0c">
-            <img class="reel-card__poster" src="videos/posters/03.jpg" alt="Video Edit 03" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="2" data-title="Video Edit 03">
+            <video class="reel-card__video" src="videos/web/03-video-3a.mp4#t=0.1" preload="metadata" poster="videos/posters/03.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">03</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="3" data-title="Video Edit 04" data-drive-id="1nYaBZIi7BuyIY2Z0_5TYVPvkerfuxlqD">
-            <img class="reel-card__poster" src="videos/posters/04.jpg" alt="Video Edit 04" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="3" data-title="Video Edit 04">
+            <video class="reel-card__video" src="videos/web/04-video-3b.mp4#t=0.1" preload="metadata" poster="videos/posters/04.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">04</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="4" data-title="Video Edit 05" data-drive-id="1AGvYT31X5KrxL5dbiFfjw0OBzzlh8zKr">
-            <img class="reel-card__poster" src="videos/posters/05.jpg" alt="Video Edit 05" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="4" data-title="Video Edit 05">
+            <video class="reel-card__video" src="videos/web/05-video-4.mp4#t=0.1" preload="metadata" poster="videos/posters/05.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">05</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="5" data-title="Video Edit 06" data-drive-id="18vRehLdbGfdOxuE8YTaVCHoV26pDUSlh">
-            <img class="reel-card__poster" src="videos/posters/06.jpg" alt="Video Edit 06" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="5" data-title="Video Edit 06">
+            <video class="reel-card__video" src="videos/web/06-video-5a.mp4#t=0.1" preload="metadata" poster="videos/posters/06.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">06</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="6" data-title="Video Edit 07" data-drive-id="1sHR51yT4GGVUfC5cKUrU2IdnMIDZFhOX">
-            <img class="reel-card__poster" src="videos/posters/07.jpg" alt="Video Edit 07" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="6" data-title="Video Edit 07">
+            <video class="reel-card__video" src="videos/web/07-video-5b.mp4#t=0.1" preload="metadata" poster="videos/posters/07.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">07</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="7" data-title="Video Edit 08" data-drive-id="1gPaUVB-XuZ-3ySuXzNTp8YJn_VECVolL">
-            <img class="reel-card__poster" src="videos/posters/08.jpg" alt="Video Edit 08" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="7" data-title="Video Edit 08">
+            <video class="reel-card__video" src="videos/web/08-video-6.mp4#t=0.1" preload="metadata" poster="videos/posters/08.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">08</span>
           </article>
 
-          <article class="reel-card reel-card--embed" data-reel-index="8" data-title="Brand Reel 09" data-drive-id="17Ahn8HZJpSTeb-r9s7SpX0D9-Q1GQv3E">
-            <img class="reel-card__poster" src="videos/posters/09.jpg" alt="Brand Reel 09" loading="lazy" decoding="async">
-            <div class="reel-card__embed-slot" aria-hidden="true"></div>
+          <article class="reel-card" data-reel-index="8" data-title="Brand Reel 09">
+            <video class="reel-card__video" src="videos/web/09-reel.mp4#t=0.1" preload="metadata" poster="videos/posters/09.jpg" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
             <span class="reel-card__badge">09</span>
           </article>
         </div>
@@ -650,6 +731,6 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=6" defer></script>
+  <script src="app.js?v=7" defer></script>
 </body>
 </html>
