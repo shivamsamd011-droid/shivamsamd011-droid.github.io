@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Shivam Deshmukh — Graphic Designer Portfolio</title>
+  <link rel="preload" as="image" href="frames/ezgif-frame-001.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="agencia.css?v=7">
+</head>
+<body>
+  <canvas id="sequence" role="img" aria-label="Scroll-driven animation background"></canvas>
+  <div class="hero-spotlight" aria-hidden="true"></div>
+
+  <!-- Fixed 3-zone floating glassmorphic navigation -->
+  <header class="ag-nav">
+    <a class="ag-nav__logo" href="index.html">
+      <span class="ag-nav__dot" aria-hidden="true"></span>
+      <span>Shivam Deshmukh</span>
+    </a>
+    <nav class="ag-nav__menu" aria-label="Primary navigation">
+      <a class="nav-link is-active" href="index.html" aria-current="page">Process</a>
+      <a class="nav-link" href="work.html">Work</a>
+      <a class="nav-link" href="about.html">About Me</a>
+    </nav>
+    <div class="ag-nav__chat">
+      <a class="glass-btn" href="mailto:Shivamsam8020@gmail.com">
+        <span class="glass-btn__label">Chat</span>
+        <span class="glass-btn__circle" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 01. Hero Section & 02. Creative Philosophy & 03. Horizontal Moving Strip -->
+    <section class="hero" id="top">
+      <div class="hero__grid">
+        <div class="hero__left">
+          <p class="hero-eyebrow"><span data-shiny data-shiny-speed="3.8" data-shiny-delay="1.2" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">Shivam Deshmukh · Graphic Designer</span></p>
+          <h1 class="hero__title hero__title--approach"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.8" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">DESIGN IS MORE<br>THAN JUST<br>WHAT YOU SEE.</span></h1>
+          <p class="hero__subtitle"><span data-shiny data-shiny-speed="4.2" data-shiny-delay="1.2" data-shiny-color="#bdbdbd" data-shiny-shine="#ffffff">I turn complex briefs, product challenges and brand objectives into clear, engaging and purposeful visual experiences.</span> From understanding the problem to executing the final creative, every design decision has a reason.</p>
+          <div class="hero__actions">
+            <a class="pill-cta" href="#process">
+              <span class="pill-cta__label">Explore My Process</span>
+              <span class="pill-cta__icon" aria-hidden="true">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+                  <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a class="pill-ghost" href="work.html#portfolio-gallery">View Selected Work</a>
+          </div>
+
+          <!-- 02. Creative Philosophy (3 compact cards inside open left zone) -->
+          <div class="hero-phil">
+            <p class="hero-phil__label"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">My Design Philosophy</span></p>
+            <div class="hero-phil__grid">
+              <article class="glass-panel phil-card">
+                <span class="phil-card__num">01</span>
+                <h2 class="phil-card__title"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Understand The Why</span></h2>
+                <p class="phil-card__desc">Every project starts with understanding the product, audience and purpose behind the brief.</p>
+              </article>
+
+              <article class="glass-panel phil-card">
+                <span class="phil-card__num">02</span>
+                <h2 class="phil-card__title"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1.1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Think Beyond The Brief</span></h2>
+                <p class="phil-card__desc">I look for visual opportunities that make a product stand out while keeping its core message clear.</p>
+              </article>
+
+              <article class="glass-panel phil-card">
+                <span class="phil-card__num">03</span>
+                <h2 class="phil-card__title"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1.2" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Design With Purpose</span></h2>
+                <p class="phil-card__desc">Every element, layout and visual choice works towards a specific communication goal.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 03. Horizontal Moving Text Strip -->
+      <div class="approach-marquee" aria-label="Design approach and expertise">
+        <div class="approach-marquee__track">
+          <div class="approach-marquee__group">
+            <span>Product Storytelling</span><i aria-hidden="true">&bull;</i>
+            <span>Visual Strategy</span><i aria-hidden="true">&bull;</i>
+            <span>Creative Thinking</span><i aria-hidden="true">&bull;</i>
+            <span>Brand Communication</span><i aria-hidden="true">&bull;</i>
+            <span>Design Execution</span><i aria-hidden="true">&bull;</i>
+            <span>Visual Experimentation</span><i aria-hidden="true">&bull;</i>
+          </div>
+          <div class="approach-marquee__group" aria-hidden="true">
+            <span>Product Storytelling</span><i>&bull;</i>
+            <span>Visual Strategy</span><i>&bull;</i>
+            <span>Creative Thinking</span><i>&bull;</i>
+            <span>Brand Communication</span><i>&bull;</i>
+            <span>Design Execution</span><i>&bull;</i>
+            <span>Visual Experimentation</span><i>&bull;</i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. How I Approach a Project (5-step interactive process) -->
+    <section class="systems" id="process">
+      <span class="deco-bg-text" data-reveal="up" aria-hidden="true">PROCESS</span>
+      <div class="systems__header">
+        <h2 class="section-heading" data-reveal="mask">
+          <span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">FROM BRIEF</span><br>
+          <span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">TO VISUAL</span><br>
+          <span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">IMPACT.</span>
+        </h2>
+        <p class="systems__intro">Good design doesn&rsquo;t start with visuals. It starts with asking the right questions, understanding the challenge and finding the right way to communicate.</p>
+      </div>
+
+      <div class="accordion">
+        <article class="accordion__item" data-open="false">
+          <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="panel-01">
+            <span class="accordion__index">[01]</span>
+            <span class="accordion__title"><span data-shiny data-shiny-speed="3.8" data-shiny-delay="1.1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Understand The Brief</span></span>
+            <span class="accordion__icon" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <div class="accordion__panel" id="panel-01">
+            <div class="accordion__panel-inner">
+              <div class="accordion__content">
+                <p class="accordion__caption">Step 01 · Research<br>&amp; clarity first</p>
+                <a class="pill-cta accordion__cta" href="#contact">
+                  <span class="pill-cta__label">Discuss a Brief</span>
+                  <span class="pill-cta__icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </a>
+                <div class="accordion__copy">
+                  <p>Before opening any design tool, I understand the product, its audience, key USPs and communication objectives.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion__item" data-open="false">
+          <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="panel-02">
+            <span class="accordion__index">[02]</span>
+            <span class="accordion__title"><span data-shiny data-shiny-speed="3.8" data-shiny-delay="1.15" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Identify The Challenge</span></span>
+            <span class="accordion__icon" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <div class="accordion__panel" id="panel-02">
+            <div class="accordion__panel-inner">
+              <div class="accordion__content">
+                <p class="accordion__caption">Step 02 · Diagnose<br>gaps &amp; opportunities</p>
+                <a class="pill-cta accordion__cta" href="#contact">
+                  <span class="pill-cta__label">Discuss a Brief</span>
+                  <span class="pill-cta__icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </a>
+                <div class="accordion__copy">
+                  <p>I break down the brief to identify what&rsquo;s missing, what&rsquo;s confusing and what needs to stand out.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion__item" data-open="false">
+          <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="panel-03">
+            <span class="accordion__index">[03]</span>
+            <span class="accordion__title"><span data-shiny data-shiny-speed="3.8" data-shiny-delay="1.2" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Build The Visual Direction</span></span>
+            <span class="accordion__icon" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <div class="accordion__panel" id="panel-03">
+            <div class="accordion__panel-inner">
+              <div class="accordion__content">
+                <p class="accordion__caption">Step 03 · Concept<br>&amp; visual system</p>
+                <a class="pill-cta accordion__cta" href="#contact">
+                  <span class="pill-cta__label">Discuss a Brief</span>
+                  <span class="pill-cta__icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </a>
+                <div class="accordion__copy">
+                  <p>I explore layouts, compositions, typography, colours and visual references to create a direction that fits the brand.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion__item" data-open="false">
+          <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="panel-04">
+            <span class="accordion__index">[04]</span>
+            <span class="accordion__title"><span data-shiny data-shiny-speed="3.8" data-shiny-delay="1.25" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Execute &amp; Refine</span></span>
+            <span class="accordion__icon" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <div class="accordion__panel" id="panel-04">
+            <div class="accordion__panel-inner">
+              <div class="accordion__content">
+                <p class="accordion__caption">Step 04 · Craft<br>&amp; precision polish</p>
+                <a class="pill-cta accordion__cta" href="#contact">
+                  <span class="pill-cta__label">Discuss a Brief</span>
+                  <span class="pill-cta__icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </a>
+                <div class="accordion__copy">
+                  <p>I bring the concept to life through design execution, product visuals, creative compositions and detailed refinements.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="accordion__item" data-open="false">
+          <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="panel-05">
+            <span class="accordion__index">[05]</span>
+            <span class="accordion__title"><span data-shiny data-shiny-speed="3.8" data-shiny-delay="1.3" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Final Visual Delivery</span></span>
+            <span class="accordion__icon" aria-hidden="true">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </button>
+          <div class="accordion__panel" id="panel-05">
+            <div class="accordion__panel-inner">
+              <div class="accordion__content">
+                <p class="accordion__caption">Step 05 · Launch-ready<br>&amp; brand aligned</p>
+                <a class="pill-cta accordion__cta" href="#contact">
+                  <span class="pill-cta__label">Discuss a Brief</span>
+                  <span class="pill-cta__icon" aria-hidden="true">
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </a>
+                <div class="accordion__copy">
+                  <p>The final output is designed to be visually consistent, communication-focused and aligned with the brand&rsquo;s objectives.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05. Design Challenges & Solutions | 06. Brands Worked With | 07. What I Focus On -->
+    <section class="studio" id="brands">
+      <span class="deco-bg-text" data-reveal="up" aria-hidden="true">BRANDS</span>
+      <div class="studio__top">
+        <p class="studio__mark"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1.1" data-shiny-color="#bdbdbd" data-shiny-shine="#ffffff">DESIGN CHALLENGES<br>&amp; SOLUTIONS</span></p>
+        <div class="studio__statement-wrap">
+          <h2 class="studio__statement" data-reveal="mask">
+            <span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">EVERY BRIEF</span><br>
+            <span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">HAS A CHALLENGE.</span><br>
+            <span class="studio__indent"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.1" data-shiny-yoyo="true" data-shiny-direction="right" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">EVERY CHALLENGE<br>NEEDS A VISUAL SOLUTION.</span></span>
+          </h2>
+          <p class="studio__subcopy">From simplifying complex product information to creating standout visuals in crowded categories, I approach every challenge with creative thinking and purposeful execution.</p>
+        </div>
+        <p class="micro-label studio__tag"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">Problem Solving</span></p>
+      </div>
+
+      <!-- 06. Brands I've Worked With Header -->
+      <div class="brands-intro">
+        <h3 class="brands-intro__title"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">BUILT THROUGH COLLABORATION.</span></h3>
+        <p class="brands-intro__desc">Working across diverse product categories, creating visual communication for brands in FMCG, personal care, electronics, lifestyle and consumer products.</p>
+      </div>
+
+      <!-- Dual opposing infinite marquee rows (top -> right, bottom -> left) -->
+      <div class="brands-marquee" aria-label="Brands Shivam Deshmukh has worked with">
+        <div class="marquee-row marquee-row--right">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--philips" src="logos/philips.svg" alt="Philips">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--act" src="logos/act-ii.png" alt="ACT II">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--sugar" src="logos/sugar-free.svg" alt="Sugar Free">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--oren" src="logos/oren.svg" alt="Oren">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--prestige" src="logos/prestige.png" alt="Prestige">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--santoor" src="logos/santoor.png" alt="Santoor">
+              </span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--philips" src="logos/philips.svg" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--act" src="logos/act-ii.png" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--sugar" src="logos/sugar-free.svg" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--oren" src="logos/oren.svg" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--prestige" src="logos/prestige.png" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--santoor" src="logos/santoor.png" alt="">
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee-row marquee-row--left">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--boroplus" src="logos/boroplus.jpg" alt="BoroPlus">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--sensodyne" src="logos/sensodyne.png" alt="Sensodyne">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--centrum" src="logos/centrum.png" alt="Centrum">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--sundrop" src="logos/sundrop.png" alt="Sundrop Oil">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--pedigree" src="logos/pedigree.png" alt="Pedigree">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--apastro" src="logos/apastro.webp" alt="AP Astro">
+              </span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--boroplus" src="logos/boroplus.jpg" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--sensodyne" src="logos/sensodyne.png" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--centrum" src="logos/centrum.png" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--sundrop" src="logos/sundrop.png" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--pedigree" src="logos/pedigree.png" alt="">
+              </span>
+              <span class="brand-chip brand-chip--logo">
+                <img class="brand-logo brand-logo--apastro" src="logos/apastro.webp" alt="">
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 07. What I Focus On -->
+      <div class="studio__grid">
+        <div class="studio__rail">
+          <p class="micro-label"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">What I Focus On</span></p>
+          <div class="studio__nav">
+            <button class="circle-btn circle-btn--white" type="button" id="stat-prev" aria-label="Highlight previous focus card">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M9.5 6H2.5M2.5 6L5.5 3M2.5 6L5.5 9" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button class="circle-btn circle-btn--accent" type="button" id="stat-next" aria-label="Highlight next focus card">
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2.5 6H9.5M9.5 6L6.5 3M9.5 6L6.5 9" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <article class="stat-card stat-card--glass" data-active="false">
+          <p class="stat-card__value">01</p>
+          <div class="stat-card__body">
+            <h3 class="stat-card__title stat-card__title--display"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Product Storytelling</span></h3>
+            <p class="stat-card__desc">Turning product features and USPs into clear, engaging visual communication.</p>
+          </div>
+        </article>
+
+        <article class="stat-card stat-card--white" data-active="false">
+          <p class="stat-card__value">02</p>
+          <div class="stat-card__body">
+            <h3 class="stat-card__title stat-card__title--display"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#444444" data-shiny-shine="#000000">Visual Consistency</span></h3>
+            <p class="stat-card__desc">Maintaining a consistent design language across product pages, campaigns and brand touchpoints.</p>
+          </div>
+        </article>
+
+        <article class="stat-card stat-card--glass" data-active="false">
+          <p class="stat-card__value">03</p>
+          <div class="stat-card__body">
+            <h3 class="stat-card__title stat-card__title--display"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Creative Execution</span></h3>
+            <p class="stat-card__desc">Combining typography, composition, imagery and graphic elements to bring ideas to life.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 08. My Creative Thinking | 09. Tools & Execution | 10. Final Contact Section -->
+    <section class="philosophy" id="contact">
+      <span class="deco-bg-text" data-reveal="up" aria-hidden="true">THINKING</span>
+      <div class="philosophy__top">
+        <div class="philosophy__head-wrap">
+          <p class="micro-label thinking-eyebrow"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">My Creative Thinking</span></p>
+          <h2 class="philosophy__heading" data-reveal="mask">
+            <span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.8" data-shiny-yoyo="true" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">I DON&rsquo;T JUST<br>MAKE THINGS<br>LOOK GOOD.</span><br>
+            <span class="philosophy__indent"><span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.8" data-shiny-yoyo="true" data-shiny-direction="right" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">I MAKE IDEAS<br>MAKE SENSE.</span></span>
+          </h2>
+          <p class="thinking-copy">Every visual has a job to do. My focus is to find the right balance between creativity, clarity and brand communication.</p>
+        </div>
+        <p class="micro-label"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">Tools &amp; Contact</span></p>
+      </div>
+
+      <div class="philosophy__middle philosophy__middle--rail">
+        <div class="scope-cards scope-cards--rail">
+          <!-- 09. Tools & Execution Card -->
+          <article class="scope-card">
+            <div>
+              <p class="scope-card__label"><span data-shiny data-shiny-speed="3.2" data-shiny-delay="1" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">Tools &amp; Execution</span></p>
+              <p class="scope-card__price scope-card__price--display"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Tools Behind The Thinking</span></p>
+            </div>
+            <div class="skills-meters" id="skills-meters" aria-label="Design tools and capabilities"></div>
+          </article>
+
+          <!-- Compact Education Card (no redundant chart) -->
+          <article class="scope-card edu-card">
+            <p class="scope-card__label"><span data-shiny data-shiny-speed="3.2" data-shiny-delay="1" data-shiny-color="#a8a8a8" data-shiny-shine="#f22d44">Education</span></p>
+            <div class="edu-list edu-list--compact">
+              <div class="edu-item">
+                <p class="edu-item__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Pursuing Graduation</span></p>
+                <p class="edu-item__meta">IGU &middot; 2025&ndash;2028</p>
+              </div>
+              <div class="edu-item">
+                <p class="edu-item__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Animation Prime</span></p>
+                <p class="edu-item__meta">Arena Animation &middot; 2022&ndash;2024</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- 10. Unified Contact CTA & Footer -->
+  <footer class="ag-footer ag-footer--unified">
+    <div class="footer-cta">
+      <div class="contact-bar__intro">
+        <p class="contact-bar__eyebrow"><span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.9" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Have A Creative Challenge?</span></p>
+        <h3 class="contact-bar__heading"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">Let&rsquo;s turn your next brief into something meaningful.</span></h3>
+        <p class="contact-bar__desc">Have a product to launch, a brand to build or a visual challenge to solve? Let&rsquo;s create something that communicates with purpose.</p>
+      </div>
+
+      <ul class="contact-bar__chips" aria-label="Direct contact details">
+        <li>
+          <a class="contact-chip" href="tel:+919971985871">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>+91 9971985871</span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-chip" href="mailto:Shivamsam8020@gmail.com">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Shivamsam8020@gmail.com</span>
+          </a>
+        </li>
+        <li>
+          <span class="contact-chip contact-chip--static">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/>
+              <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+            <span>Sector-37D</span>
+          </span>
+        </li>
+      </ul>
+
+      <div class="contact-bar__actions">
+        <a class="pill-cta" href="mailto:Shivamsam8020@gmail.com">
+          <span class="pill-cta__label">Let&rsquo;s Work Together</span>
+          <span class="pill-cta__icon" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+              <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+        <a class="social-circle contact-bar__top" href="#top" aria-label="Back to top">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M8 13V3M8 3L4 7M8 3L12 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="ag-footer__bottom">
+      <p class="ag-footer__copy">&copy; 2026 Shivam Deshmukh &middot; Sector-37D</p>
+      <div class="ag-footer__links">
+        <a class="nav-link" href="index.html">Process</a>
+        <a class="nav-link" href="work.html">Work</a>
+        <a class="nav-link" href="about.html">About Me</a>
+        <a class="nav-link" href="mailto:Shivamsam8020@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=4" defer></script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Work — Shivam Deshmukh</title>
+  <link rel="preload" as="image" href="frames/ezgif-frame-001.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="agencia.css?v=8">
+</head>
+<body>
+  <canvas id="sequence" role="img" aria-label="Scroll-driven animation background"></canvas>
+  <div class="hero-spotlight" aria-hidden="true"></div>
+
+  <!-- Fixed 3-zone floating glassmorphic navigation -->
+  <header class="ag-nav">
+    <a class="ag-nav__logo" href="index.html">
+      <span class="ag-nav__dot" aria-hidden="true"></span>
+      <span>Shivam Deshmukh</span>
+    </a>
+    <nav class="ag-nav__menu" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Process</a>
+      <a class="nav-link is-active" href="work.html" aria-current="page">Work</a>
+      <a class="nav-link" href="about.html">About Me</a>
+    </nav>
+    <div class="ag-nav__chat">
+      <a class="glass-btn" href="mailto:Shivamsam8020@gmail.com">
+        <span class="glass-btn__label">Chat</span>
+        <span class="glass-btn__circle" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+            <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <main class="about-page">
+    <!-- 01. Hero Section -->
+    <section class="hero about-hero" id="work-top">
+      <div class="hero__grid">
+        <div class="about-col">
+          <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.8" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Selected Work · Graphic Designer</span></p>
+          <h1 class="hero__title hero__title--work"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.8" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">SELECTED<br>WORK &amp;<br>CREATIVE<br>EXECUTION.</span></h1>
+
+          <div class="about-bio glass-panel">
+            <p>A collection of visual solutions built around product storytelling, brand communication and creative problem-solving.</p>
+            <p>From eCommerce experiences to brand campaigns, every project begins with a challenge and evolves into a visual solution.</p>
+          </div>
+
+          <div class="about-meta-pills" aria-label="Work summary">
+            <span class="meta-pill">12+ Brands</span>
+            <span class="meta-pill">eCommerce Design</span>
+            <span class="meta-pill">Visual Storytelling</span>
+          </div>
+
+          <div class="hero__actions">
+            <a class="pill-cta" href="#portfolio-gallery">
+              <span class="pill-cta__label">Explore Projects</span>
+              <span class="pill-cta__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a class="pill-ghost" href="#reels-showcase">Watch Video Reels</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01B. Categorized Graphic Portfolio Showcase (22 real works from PDF) -->
+    <section class="portfolio-gallery" id="portfolio-gallery">
+      <div class="gallery-header">
+        <div class="gallery-header__copy">
+          <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.8" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Graphic Design Archive · 21 Projects</span></p>
+          <h2 class="about-heading" data-reveal="mask">
+            <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">PORTFOLIO</span><br>
+            <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">SHOWCASE.</span>
+          </h2>
+        </div>
+        <p class="gallery-header__note">Browse real graphic works across eCommerce listings, A+ Content / EBC, Quick Commerce, Pet Care, Nykaa Premium Content, and campaign creatives. Click any project to inspect full-size.</p>
+      </div>
+
+      <div class="gallery-filters" role="group" aria-label="Filter portfolio artworks by category">
+        <button class="gallery-filter-pill is-active" type="button" data-gallery-filter="all" aria-pressed="true">All Work <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="product" aria-pressed="false">Product &amp; Tech <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="fmcg" aria-pressed="false">E-Commerce &amp; FMCG <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="aplus" aria-pressed="false">A+ Content &amp; EBC <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="quick" aria-pressed="false">Quick Commerce <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="campaigns" aria-pressed="false">Social &amp; Campaigns <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="pet" aria-pressed="false">Pet Care <span class="gf-count"></span></button>
+        <button class="gallery-filter-pill" type="button" data-gallery-filter="beauty" aria-pressed="false">Nykaa &amp; Beauty <span class="gf-count"></span></button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <button class="gallery-card" type="button" data-gallery-cat="product campaigns" data-title="OREN Mate — Smart Wellness Ring" data-cat-label="Product &amp; Tech" data-desc="Smart wellness ring creative suite highlighting sleep tracking, 2.2mm slim profile, and 5ATM water resistance.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/01-oren-smart-ring.jpg" alt="OREN Mate smart wellness ring graphic design showcase" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">01</span><span class="gallery-card__tag">Product &amp; Tech</span></span>
+            <span class="gallery-card__title">OREN Mate Smart Ring</span>
+            <span class="gallery-card__sub">Wearables &middot; Lifestyle &amp; Feature Cards</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="product" data-title="Titan — Gold Skeleton Automatic Watch" data-cat-label="Product &amp; Tech" data-desc="Luxury timepiece visual communication focusing on macro craft detail, refined profile, and premium typography.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/02-titan-watch.jpg" alt="Titan gold skeleton automatic watch product visuals" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">02</span><span class="gallery-card__tag">Product &amp; Tech</span></span>
+            <span class="gallery-card__title">Titan Automatic Watch</span>
+            <span class="gallery-card__sub">Watches &middot; Product Storytelling</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="fmcg campaigns" data-title="Sundrop — High Protein Peanut Butter" data-cat-label="E-Commerce &amp; FMCG" data-desc="Protein Day campaign banner combining appetizing food staging with bold high-contrast product communication.">
+          <span class="gallery-card__media gallery-card__media--dark">
+            <img src="portfolio-work/04-sundrop-peanut-butter.jpg" alt="Sundrop high protein peanut butter Protein Day campaign banner" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">03</span><span class="gallery-card__tag">FMCG &amp; Campaigns</span></span>
+            <span class="gallery-card__title">Sundrop Peanut Butter</span>
+            <span class="gallery-card__sub">Protein Day &middot; Campaign Hero Banner</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="fmcg" data-title="ACT II — Butter Popcorn Listing Set" data-cat-label="E-Commerce &amp; FMCG" data-desc="Complete eCommerce lifestyle and benefit-led image sequence for microwave butter popcorn.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/05-act-ii-popcorn.jpg" alt="ACT II butter popcorn eCommerce listing images" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">04</span><span class="gallery-card__tag">E-Commerce &amp; FMCG</span></span>
+            <span class="gallery-card__title">ACT II Butter Popcorn</span>
+            <span class="gallery-card__sub">Snacks &middot; Lifestyle Listing Suite</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="fmcg campaigns" data-title="ACT II — Nachoz Cheese Visuals" data-cat-label="E-Commerce &amp; FMCG" data-desc="Vibrant snack campaign creative highlighting cheesy crunch, dips, and playful serving styles.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/06-act-ii-nachoz.jpg" alt="ACT II Nachoz Cheese campaign creatives" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">05</span><span class="gallery-card__tag">FMCG &amp; Campaigns</span></span>
+            <span class="gallery-card__title">ACT II Nachoz Cheese</span>
+            <span class="gallery-card__sub">Snacks &middot; Promotional &amp; Food Visuals</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="product" data-title="Pumera — Compact Massage Gun" data-cat-label="Product &amp; Tech" data-desc="Structured eCommerce infographics covering 24W motor, 3300 strokes/min, 6 speed levels, and portable ergonomics.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/07-pumera-massage-gun.jpg" alt="Pumera compact massage gun eCommerce infographics" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">06</span><span class="gallery-card__tag">Product &amp; Tech</span></span>
+            <span class="gallery-card__title">Pumera Massage Gun</span>
+            <span class="gallery-card__sub">Appliances &middot; Feature Breakdown</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="aplus fmcg" data-title="Sugar Free D'lite — Occasions A+ Content" data-cat-label="A+ Content &amp; EBC" data-desc="Rich festive A+ Content modules designed for gift packs, chocolate bars, almonds, and no-added-sugar cookies.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/08-sugar-free-dlite-aplus.jpg" alt="Sugar Free D'lite Occasions A+ content modules" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">07</span><span class="gallery-card__tag">A+ Content &amp; EBC</span></span>
+            <span class="gallery-card__title">Sugar Free D&rsquo;lite A+</span>
+            <span class="gallery-card__sub">Festive &middot; Enhanced Brand Content</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="aplus fmcg" data-title="Sugar Free D'lite — Chocolates &amp; Cookies" data-cat-label="A+ Content &amp; EBC" data-desc="Flavor-variant PDP graphics spanning dark chocolate bars and baked berry, hazelnut, and choco-chip cookies.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/09-sugar-free-dlite-range.jpg" alt="Sugar Free D'lite chocolates and cookies PDP graphics" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">08</span><span class="gallery-card__tag">A+ Content &amp; EBC</span></span>
+            <span class="gallery-card__title">Sugar Free D&rsquo;lite Range</span>
+            <span class="gallery-card__sub">Confectionery &middot; Variant Cards</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="fmcg" data-title="Harvest Gold (Grupo Bimbo) — Bread Range" data-cat-label="E-Commerce &amp; FMCG" data-desc="Clean nutritional storytelling highlighting 100% Atta, zero maida, zero trans fat, and fibre benefits.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/10-harvest-gold-bread.jpg" alt="Harvest Gold Grupo Bimbo bread range eCommerce visuals" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">09</span><span class="gallery-card__tag">E-Commerce &amp; FMCG</span></span>
+            <span class="gallery-card__title">Harvest Gold Bread</span>
+            <span class="gallery-card__sub">Grupo Bimbo &middot; Range &amp; Infographics</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="product" data-title="Prestige (Judge) — InstaAir Airfryer" data-cat-label="Product &amp; Tech" data-desc="Appliance listing visuals showcasing 360-degree rapid air tech, 8 preset cooking menus, and key specs.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/11-prestige-airfryer.jpg" alt="Prestige Judge InstaAir airfryer product listing visuals" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">10</span><span class="gallery-card__tag">Product &amp; Tech</span></span>
+            <span class="gallery-card__title">Prestige InstaAir Airfryer</span>
+            <span class="gallery-card__sub">Kitchen Tech &middot; Feature Visuals</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="aplus fmcg" data-title="Wagh Bakri Mili — Strong Leaf Tea" data-cat-label="A+ Content &amp; EBC" data-desc="Warm beverage A+ storytelling blending tea-garden provenance, pouring motion, and brand trust badges.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/12-wagh-bakri-mili-tea.jpg" alt="Wagh Bakri Mili strong leaf tea A+ content showcase" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">11</span><span class="gallery-card__tag">A+ Content &amp; EBC</span></span>
+            <span class="gallery-card__title">Wagh Bakri Mili Tea</span>
+            <span class="gallery-card__sub">Beverages &middot; Lifestyle &amp; EBC</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="product" data-title="Philips Lighting — Saturn LED Ceiling Light" data-cat-label="Product &amp; Tech" data-desc="Technical product suite featuring WiZ smart control, wattage/lumen specs, dimensions, and installation guide.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/13-philips-lighting.jpg" alt="Philips Lighting Saturn LED ceiling light infographic suite" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">12</span><span class="gallery-card__tag">Product &amp; Tech</span></span>
+            <span class="gallery-card__title">Philips Saturn LED</span>
+            <span class="gallery-card__sub">Lighting &middot; Specs &amp; Installation</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="fmcg campaigns" data-title="Mrs. Bector's English Oven — Range" data-cat-label="E-Commerce &amp; FMCG" data-desc="High-energy bakery social &amp; product suite spanning sandwich bread, burger buns, kulcha, and pizza bases.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/14-english-oven-bakery.jpg" alt="Mrs Bector's English Oven bakery product creatives" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">13</span><span class="gallery-card__tag">FMCG &amp; Campaigns</span></span>
+            <span class="gallery-card__title">English Oven Bakery</span>
+            <span class="gallery-card__sub">Mrs. Bector&rsquo;s &middot; 9-Visual Suite</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="quick fmcg campaigns" data-title="Quick Commerce — Blinkit, BigBasket, Swiggy &amp; Zepto" data-cat-label="Quick Commerce" data-desc="Platform-native promotional banners crafted for ACT II, Sundrop, Purrfeto, and Bowlers across India's top Q-Commerce apps.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/15-quick-commerce-suite.jpg" alt="Quick commerce banners for Blinkit, BigBasket, Swiggy, and Zepto" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">14</span><span class="gallery-card__tag">Quick Commerce</span></span>
+            <span class="gallery-card__title">Q-Commerce Suite</span>
+            <span class="gallery-card__sub">Blinkit &middot; BigBasket &middot; Swiggy &middot; Zepto</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="campaigns fmcg" data-title="Anmol — Choco Chip Cookies Showcase" data-cat-label="Social &amp; Campaigns" data-desc="Composite showcase presentation highlighting cookie crunch, floating chocolate chips, and bold purple visual hierarchy.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/16-anmol-chocochip-showcase.jpg" alt="Anmol Choco Chip Cookies visual showcase" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">15</span><span class="gallery-card__tag">Social &amp; Campaigns</span></span>
+            <span class="gallery-card__title">Anmol Choco Chip</span>
+            <span class="gallery-card__sub">Bakery &middot; Composite Key Visual</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="campaigns fmcg" data-title="Anmol &amp; Romanzo — Cookies &amp; Cakes" data-cat-label="Social &amp; Campaigns" data-desc="Full food-advertising grid spanning Anmol Choco Chip, Digestive, Cakes, and Romanzo liquid-chocolate splash visuals.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/17-anmol-romanzo-collection.jpg" alt="Anmol and Romanzo cookies and cakes campaign creatives" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">16</span><span class="gallery-card__tag">Social &amp; Campaigns</span></span>
+            <span class="gallery-card__title">Anmol &amp; Romanzo</span>
+            <span class="gallery-card__sub">Food Ads &middot; Splash &amp; Lifestyle</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="pet aplus" data-title="Pedigree — Biscrok Dog Treats A+" data-cat-label="Pet Care" data-desc="Playful yellow-coded A+ Content system featuring benefit icons, feeding guidelines, and flavour lineup.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/18-pedigree-biscrok.jpg" alt="Pedigree Biscrok dog treats A+ content showcase" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">17</span><span class="gallery-card__tag">Pet Care</span></span>
+            <span class="gallery-card__title">Pedigree Biscrok</span>
+            <span class="gallery-card__sub">Pet Nutrition &middot; A+ &amp; Infographics</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="pet" data-title="Bowlers — Nutrimax Club Dog Food" data-cat-label="Pet Care" data-desc="Benefit-led dog food PDP visuals detailing joint/digestive support, ingredient wheel, and 7-day transition guide.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/19-bowlers-dog-food.jpg" alt="Bowlers Nutrimax Club dog food listing visuals" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">18</span><span class="gallery-card__tag">Pet Care</span></span>
+            <span class="gallery-card__title">Bowlers Nutrimax Club</span>
+            <span class="gallery-card__sub">Dog Food &middot; Ingredients &amp; Guides</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="pet" data-title="Purrfeto — Adult Cat Food" data-cat-label="Pet Care" data-desc="Structured cat nutrition suite covering taurine/antioxidant perks, guaranteed analysis chart, and transition guide.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/20-purrfeto-cat-food.jpg" alt="Purrfeto adult cat food eCommerce listing suite" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">19</span><span class="gallery-card__tag">Pet Care</span></span>
+            <span class="gallery-card__title">Purrfeto Cat Food</span>
+            <span class="gallery-card__sub">Cat Food &middot; Data &amp; Nutrition Cards</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="aplus product" data-title="Lumax — Automotive Glass Cleaner A+" data-cat-label="A+ Content &amp; EBC" data-desc="Automotive care listing &amp; A+ suite showcasing stain-removal icons, vehicle hotspots, and before/after proof.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/21-lumax-glass-cleaner.jpg" alt="Lumax automotive glass cleaner A+ content showcase" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">20</span><span class="gallery-card__tag">A+ Content &amp; EBC</span></span>
+            <span class="gallery-card__title">Lumax Glass Cleaner</span>
+            <span class="gallery-card__sub">Auto Care &middot; Before/After &amp; EBC</span>
+          </span>
+        </button>
+
+        <button class="gallery-card" type="button" data-gallery-cat="beauty aplus" data-title="Nykaa Premium Content — Kai, Neutrogena, Paree &amp; Biotique" data-cat-label="Nykaa &amp; Beauty" data-desc="Vertical long-form A+ brand stories designed for Nykaa covering beauty, skincare, and personal-care essentials.">
+          <span class="gallery-card__media">
+            <img src="portfolio-work/22-nykaa-premium-content.jpg" alt="Nykaa premium A+ content for Kai, Neutrogena, Paree, and Biotique" loading="lazy" decoding="async">
+            <span class="gallery-card__zoom" aria-hidden="true">&#8599; View</span>
+          </span>
+          <span class="gallery-card__meta">
+            <span class="gallery-card__top"><span class="gallery-card__num">21</span><span class="gallery-card__tag">Nykaa &amp; Beauty</span></span>
+            <span class="gallery-card__title">Nykaa Premium Content</span>
+            <span class="gallery-card__sub">Kai &middot; Neutrogena &middot; Paree &middot; Biotique</span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 01C. Cascading Vertical Video Reels Showcase (9 Drive videos) -->
+    <section class="reels-showcase" id="reels-showcase" aria-label="Video reels and motion edits">
+      <div class="reels-header">
+        <div class="gallery-header__copy">
+          <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.8" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Motion &amp; Video Edits · 9 Reels</span></p>
+          <h2 class="about-heading" data-reveal="mask">
+            <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">VIDEO</span><br>
+            <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">SHOWCASE.</span>
+          </h2>
+        </div>
+        <p class="gallery-header__note">Vertical reels, motion edits, and brand video creatives. Use the arrows, click any flanking reel, or swipe to browse.</p>
+      </div>
+
+      <div class="reels-stage" id="reels-stage" tabindex="0" aria-roledescription="carousel" aria-label="Cascading vertical video carousel">
+        <button class="reels-arrow reels-arrow--prev" type="button" id="reels-prev" aria-label="Previous video">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <div class="reels-deck" id="reels-deck">
+          <article class="reel-card" data-reel-index="0" data-title="Video Edit 01">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=1ewtwGglV5RHCLSQlWqDqgpiSsbOgwYCe&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">01</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="1" data-title="Video Edit 02">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=1rMOS5cUEkvaAcfaDj9jyHvDIfjllZMvC&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">02</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="2" data-title="Video Edit 03">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=17HCxqJ_freJYvRgKLgXdEraV0QpRGR0c&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">03</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="3" data-title="Video Edit 04">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=1nYaBZIi7BuyIY2Z0_5TYVPvkerfuxlqD&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">04</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="4" data-title="Video Edit 05">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=1AGvYT31X5KrxL5dbiFfjw0OBzzlh8zKr&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">05</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="5" data-title="Video Edit 06">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=18vRehLdbGfdOxuE8YTaVCHoV26pDUSlh&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">06</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="6" data-title="Video Edit 07">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=1sHR51yT4GGVUfC5cKUrU2IdnMIDZFhOX&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">07</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="7" data-title="Video Edit 08">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=1gPaUVB-XuZ-3ySuXzNTp8YJn_VECVolL&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">08</span>
+          </article>
+
+          <article class="reel-card" data-reel-index="8" data-title="Brand Reel 09">
+            <video class="reel-card__video" src="https://drive.usercontent.google.com/download?id=17Ahn8HZJpSTeb-r9s7SpX0D9-Q1GQv3E&export=download&confirm=t#t=0.1" preload="metadata" playsinline muted loop></video>
+            <div class="reel-card__controls">
+              <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
+                <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
+                <svg class="icon-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
+              </button>
+              <button class="reel-ctrl-btn reel-ctrl-mute" type="button" aria-label="Unmute video">
+                <svg class="icon-muted" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                <svg class="icon-sound" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+              </button>
+            </div>
+            <span class="reel-card__badge">09</span>
+          </article>
+        </div>
+
+        <button class="reels-arrow reels-arrow--next" type="button" id="reels-next" aria-label="Next video">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="reels-status">
+        <span class="reels-status__counter" id="reels-counter">01 / 09</span>
+        <div class="reels-dots" id="reels-dots" aria-label="Select reel"></div>
+        <span class="reels-status__hint">Click side reel or use arrows</span>
+      </div>
+    </section>
+
+    <!-- 04. Capabilities & Deliverables -->
+    <section class="about-section" id="deliverables">
+      <span class="deco-bg-text" data-reveal="up" aria-hidden="true">CREATE</span>
+      <div class="about-col">
+        <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.9" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Capabilities &amp; Deliverables</span></p>
+        <h2 class="about-heading" data-reveal="mask">
+          <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">WHAT I</span><br>
+          <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">CREATE.</span>
+        </h2>
+
+        <p class="work-section-intro">Different challenges require different creative approaches. My work spans across product communication, digital brand experiences and campaign-led visual design.</p>
+
+        <div class="deliverables-list">
+          <article class="glass-panel deliverable-row">
+            <span class="strength-card__num">[01]</span>
+            <div>
+              <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Amazon PDPs &amp; A+ Content</span></h3>
+              <p class="strength-card__desc">Product listing images, feature breakdowns, lifestyle compositions and enhanced brand content designed to communicate product value.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel deliverable-row">
+            <span class="strength-card__num">[02]</span>
+            <div>
+              <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Product Visualization</span></h3>
+              <p class="strength-card__desc">Product-focused compositions, creative image treatments, realistic product scenes and visual storytelling.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel deliverable-row">
+            <span class="strength-card__num">[03]</span>
+            <div>
+              <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Brand Identity Materials</span></h3>
+              <p class="strength-card__desc">Visual identity systems, typography, colour direction and consistent brand communication across digital platforms.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel deliverable-row">
+            <span class="strength-card__num">[04]</span>
+            <div>
+              <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.3" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Social &amp; Campaign Creatives</span></h3>
+              <p class="strength-card__desc">Promotional creatives, campaign concepts and digital assets designed around brand messaging and audience engagement.</p>
+            </div>
+          </article>
+
+          <article class="glass-panel deliverable-row">
+            <span class="strength-card__num">[05]</span>
+            <div>
+              <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.4" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">Digital &amp; UI Graphics</span></h3>
+              <p class="strength-card__desc">Website banners, visual elements, layouts and digital communication assets.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. My Approach to Every Project -->
+    <section class="about-section" id="approach-work">
+      <span class="deco-bg-text" data-reveal="up" aria-hidden="true">THINKING</span>
+      <div class="about-col">
+        <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.9" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">My Approach to Every Project</span></p>
+        <h2 class="about-heading" data-reveal="mask">
+          <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">THE THINKING</span><br>
+          <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">BEHIND THE</span><br>
+          <span data-shiny data-shiny-speed="3.4" data-shiny-delay="1" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">VISUALS.</span>
+        </h2>
+
+        <div class="approach-grid">
+          <article class="glass-panel approach-card">
+            <span class="strength-card__num">[01]</span>
+            <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">The Challenge</span></h3>
+            <p class="strength-card__desc">Understanding the product, identifying communication gaps and finding what needs to stand out.</p>
+          </article>
+
+          <article class="glass-panel approach-card">
+            <span class="strength-card__num">[02]</span>
+            <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.1" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">The Direction</span></h3>
+            <p class="strength-card__desc">Exploring visual references, creative concepts, compositions and design possibilities.</p>
+          </article>
+
+          <article class="glass-panel approach-card">
+            <span class="strength-card__num">[03]</span>
+            <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.2" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">The Execution</span></h3>
+            <p class="strength-card__desc">Combining product imagery, typography, layouts and graphic elements into a cohesive visual.</p>
+          </article>
+
+          <article class="glass-panel approach-card">
+            <span class="strength-card__num">[04]</span>
+            <h3 class="strength-card__title"><span data-shiny data-shiny-speed="3.6" data-shiny-delay="1.3" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff">The Refinement</span></h3>
+            <p class="strength-card__desc">Improving visual hierarchy, consistency and clarity through detailed design iterations.</p>
+          </article>
+        </div>
+
+        <p class="approach-closing">Behind every strong visual is a clear creative decision.</p>
+      </div>
+    </section>
+
+    <!-- 06. Final Contact Section -->
+    <section class="about-section about-section--last" id="work-contact">
+      <span class="deco-bg-text" data-reveal="up" aria-hidden="true">2026</span>
+      <div class="about-col">
+        <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.9" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Have A Project Or Creative Challenge?</span></p>
+        <h2 class="about-heading" data-reveal="mask">
+          <span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.8" data-shiny-yoyo="true" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">LET&rsquo;S CREATE<br>SOMETHING<br>MEANINGFUL.</span>
+        </h2>
+
+        <div class="glass-panel about-contact-card">
+          <p class="timeline-card__note">Have a product, brand or creative brief that needs a fresh visual perspective? Let&rsquo;s collaborate and turn ideas into impactful design solutions.</p>
+          <ul class="contact-list">
+            <li>
+              <a class="contact-link" href="tel:+919971985871">
+                <span class="contact-link__icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link__label">Phone</span>
+                  <span class="contact-link__value">+91 9971985871</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a class="contact-link" href="mailto:Shivamsam8020@gmail.com">
+                <span class="contact-link__icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                    <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M22 6l-10 7L2 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link__label">Email</span>
+                  <span class="contact-link__value">Shivamsam8020@gmail.com</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <div class="contact-link contact-link--static">
+                <span class="contact-link__icon" aria-hidden="true">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" stroke="currentColor" stroke-width="1.8"/>
+                    <circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                </span>
+                <span>
+                  <span class="contact-link__label">Area</span>
+                  <span class="contact-link__value">Sector-37D</span>
+                </span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="about-contact-actions">
+            <a class="pill-cta" href="mailto:Shivamsam8020@gmail.com">
+              <span class="pill-cta__label">Start a Project</span>
+              <span class="pill-cta__icon" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                  <path d="M2.5 9.5L9.5 2.5M9.5 2.5H4M9.5 2.5V8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
+            <a class="pill-ghost" href="index.html">Back to Portfolio</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ag-footer">
+    <p class="ag-footer__copy">&copy; 2026 Shivam Deshmukh &middot; Sector-37D</p>
+    <div class="ag-footer__links">
+      <a class="nav-link" href="index.html">Process</a>
+      <a class="nav-link" href="work.html">Work</a>
+      <a class="nav-link" href="about.html">About Me</a>
+      <a class="nav-link" href="mailto:Shivamsam8020@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <dialog class="work-lightbox" id="work-lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-shell">
+      <div class="lightbox-top">
+        <div class="lightbox-heading">
+          <span class="lightbox-counter" id="lightbox-counter">01 / 21</span>
+          <span class="lightbox-cat" id="lightbox-cat">Category</span>
+          <h2 class="lightbox-title" id="lightbox-title">Project Title</h2>
+        </div>
+        <button class="lightbox-close" type="button" id="lightbox-close" aria-label="Close preview">&times;</button>
+      </div>
+      <div class="lightbox-stage">
+        <button class="lightbox-nav lightbox-nav--prev" type="button" id="lightbox-prev" aria-label="Previous project">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M10 3L5 8L10 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+        <button class="lightbox-nav lightbox-nav--next" type="button" id="lightbox-next" aria-label="Next project">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M6 3L11 8L6 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-bottom">
+        <p class="lightbox-desc" id="lightbox-desc"></p>
+        <span class="lightbox-hint">&larr; / &rarr; Navigate &middot; Esc Close</span>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js?v=5" defer></script>
+</body>
+</html>

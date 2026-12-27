@@ -1,2 +1,3 @@
-# shivamsamd011-droid.github.io
-Shivam Deshmukh — Graphic Designer Portfolio (Interactive Scroll, 21 Graphic Works &amp; 9 Video Reels)
+# Shivam Deshmukh - Graphic Designer Portfolio
+
+Live site: https://shivamsamd011-droid.github.io/
