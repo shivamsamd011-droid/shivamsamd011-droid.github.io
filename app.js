@@ -653,6 +653,31 @@
 
     function syncReelPlayback() {
       reelCards.forEach((card, idx) => {
+        const isCenter = idx === activeIdx;
+        const driveId = card.getAttribute('data-drive-id');
+        const embedSlot = card.querySelector('.reel-card__embed-slot');
+
+        if (card.classList.contains('reel-card--embed') && driveId && embedSlot) {
+          if (isCenter && inViewport) {
+            if (!embedSlot.querySelector('iframe')) {
+              const iframe = document.createElement('iframe');
+              iframe.className = 'reel-card__iframe';
+              iframe.src = `https://drive.google.com/file/d/${driveId}/preview`;
+              iframe.allow = 'autoplay; encrypted-media; fullscreen';
+              iframe.allowFullscreen = true;
+              iframe.title = card.getAttribute('data-title') || `Video ${idx + 1}`;
+              embedSlot.appendChild(iframe);
+            }
+            card.classList.add('has-iframe');
+          } else {
+            if (embedSlot.firstChild) {
+              embedSlot.innerHTML = '';
+            }
+            card.classList.remove('has-iframe');
+          }
+          return;
+        }
+
         const video = card.querySelector('video');
         const playBtn = card.querySelector('.reel-ctrl-play');
         const muteBtn = card.querySelector('.reel-ctrl-mute');
@@ -662,7 +687,6 @@
         card.classList.toggle('is-muted', globalMuted);
         if (muteBtn) muteBtn.setAttribute('aria-label', globalMuted ? 'Unmute video' : 'Mute video');
 
-        const isCenter = idx === activeIdx;
         if (isCenter && inViewport && !userPaused) {
           card.classList.remove('is-paused');
           if (playBtn) playBtn.setAttribute('aria-label', 'Pause video');
