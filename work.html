@@ -10,7 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=3">
-  <link rel="stylesheet" href="agencia.css?v=10">
+  <link rel="stylesheet" href="agencia.css?v=11">
+  <link rel="stylesheet" href="nzn-motion.css?v=2">
 </head>
 <body>
   <canvas id="sequence" role="img" aria-label="Scroll-driven animation background"></canvas>
@@ -45,7 +46,7 @@
       <div class="hero__grid">
         <div class="about-col">
           <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.8" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Selected Work · Graphic Designer</span></p>
-          <h1 class="hero__title hero__title--work"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.8" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">SELECTED<br>WORK &amp;<br>CREATIVE<br>EXECUTION.</span></h1>
+          <h1 class="hero__title hero__title--work"><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.8" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">SELECTED</span><br><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.85" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">WORK &amp;</span><br><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.9" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">CREATIVE</span><br><span data-shiny data-shiny-speed="3.4" data-shiny-delay="0.95" data-shiny-color="#cfcfcf" data-shiny-shine="#ffffff" data-shiny-pause-on-hover="true">EXECUTION.</span></h1>
 
           <div class="about-bio glass-panel">
             <p>A collection of visual solutions built around product storytelling, brand communication and creative problem-solving.</p>
@@ -374,7 +375,7 @@
 
         <div class="reels-deck" id="reels-deck">
           <article class="reel-card" data-reel-index="0" data-title="Video Edit 01">
-            <video class="reel-card__video" src="videos/web/01-video-1.mp4#t=0.1" preload="auto" poster="videos/posters/01.jpg" playsinline muted loop></video>
+            <video class="reel-card__video" src="videos/web/01-video-1.mp4#t=0.1" preload="auto" poster="videos/posters/01.jpg" autoplay playsinline muted loop></video>
             <div class="reel-card__controls">
               <button class="reel-ctrl-btn reel-ctrl-play" type="button" aria-label="Pause video">
                 <svg class="icon-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2.5" width="3.6" height="11" rx="0.8"/><rect x="9.4" y="2.5" width="3.6" height="11" rx="0.8"/></svg>
@@ -626,7 +627,9 @@
       <div class="about-col">
         <p class="about-eyebrow"><span data-shiny data-shiny-speed="2.8" data-shiny-delay="0.9" data-shiny-color="#f22d44" data-shiny-shine="#ffd6db">Have A Project Or Creative Challenge?</span></p>
         <h2 class="about-heading" data-reveal="mask">
-          <span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.8" data-shiny-yoyo="true" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">LET&rsquo;S CREATE<br>SOMETHING<br>MEANINGFUL.</span>
+          <span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.8" data-shiny-yoyo="true" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">LET&rsquo;S CREATE</span><br>
+          <span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.85" data-shiny-yoyo="true" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">SOMETHING</span><br>
+          <span data-shiny data-shiny-speed="3.2" data-shiny-delay="0.9" data-shiny-yoyo="true" data-shiny-color="#d0d0d0" data-shiny-shine="#ffffff">MEANINGFUL.</span>
         </h2>
 
         <div class="glass-panel about-contact-card">
@@ -731,6 +734,10 @@
     </div>
   </dialog>
 
-  <script src="app.js?v=7" defer></script>
+  <script src="vendor/gsap.min.js" defer></script>
+  <script src="vendor/ScrollTrigger.min.js" defer></script>
+  <script src="vendor/lenis.min.js" defer></script>
+  <script src="app.js?v=8" defer></script>
+  <script src="nzn-motion.js?v=2" defer></script>
 </body>
 </html>

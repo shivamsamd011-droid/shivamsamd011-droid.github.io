@@ -1,0 +1,468 @@
+/* ==========================================================
+   NZN-INSPIRED CINEMATIC SCROLL MOTION LAYER
+   Preserves existing layout, colors, typography & imagery.
+   Adds Japanese-editorial easing, vertical text masking,
+   directional clip-path image reveals, scroll progress bar,
+   minimal chapter rail, scroll cue, and sticky storytelling.
+   ========================================================== */
+
+:root {
+  --nzn-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --nzn-ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --nzn-ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --nzn-dur: 0.9s;
+  --nzn-dur-slow: 1.15s;
+}
+
+/* Smooth Lenis baseline */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* ----------------------------------------------------------
+   DISABLE LEGACY ONE-WAY REVEALS WHEN GSAP ENGINE IS ACTIVE
+   Prevents CSS transition conflicts with reversible ScrollTrigger
+   ---------------------------------------------------------- */
+html.has-nzn-motion [data-reveal="mask"],
+html.has-nzn-motion [data-reveal="up"] {
+  transition: none !important;
+  clip-path: none;
+  opacity: 1;
+  transform: none;
+}
+
+html.has-nzn-motion .deco-bg-text {
+  will-change: transform;
+}
+
+/* Keep fixed canvas GPU-composited for subtle scale parallax */
+#sequence {
+  transform-origin: center center;
+  will-change: transform;
+}
+
+/* ----------------------------------------------------------
+   VERTICAL TEXT MASK WRAPPERS
+   Works harmoniously with ShinyText (background-clip: text)
+   ---------------------------------------------------------- */
+.nzn-mask-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.nzn-mask-line--inline {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.nzn-mask-inner {
+  display: block;
+  will-change: transform, opacity;
+}
+
+.nzn-mask-line--inline > .nzn-mask-inner {
+  display: inline-block;
+}
+
+/* Keep clip-path edge wipes crisp on section dividers */
+.nzn-section-rule {
+  position: relative;
+}
+
+.nzn-section-rule::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(242, 45, 68, 0.72), rgba(255, 255, 255, 0.16) 42%, transparent 100%);
+  transform: scaleX(var(--nzn-rule, 1));
+  transform-origin: left center;
+  pointer-events: none;
+  z-index: 4;
+}
+
+/* Hairline scrub rule under unified footer top edge */
+.ag-footer.nzn-section-rule::before {
+  background: linear-gradient(90deg, rgba(242, 45, 68, 0.85), rgba(255, 255, 255, 0.22) 55%, rgba(255, 255, 255, 0.06) 100%);
+}
+
+/* ----------------------------------------------------------
+   GLOBAL HAIRLINE SCROLL PROGRESS BAR
+   ---------------------------------------------------------- */
+.nzn-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  z-index: 60;
+  pointer-events: none;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.nzn-progress__bar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(242, 45, 68, 0.85), #f22d44 65%, #ffffff);
+  box-shadow: 0 0 10px rgba(242, 45, 68, 0.55);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* ----------------------------------------------------------
+   HERO EDITORIAL SCROLL INDICATOR (subtle vertical drop)
+   ---------------------------------------------------------- */
+.nzn-scroll-cue {
+  position: fixed;
+  right: var(--pad-x);
+  bottom: clamp(18px, 3vh, 30px);
+  z-index: 25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  color: rgba(255, 255, 255, 0.68);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.7);
+  transition: opacity 0.45s var(--nzn-ease);
+}
+
+.nzn-scroll-cue.is-hidden {
+  opacity: 0;
+}
+
+.nzn-scroll-cue__label {
+  font-family: var(--font-sans);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  writing-mode: vertical-rl;
+}
+
+.nzn-scroll-cue__line {
+  position: relative;
+  width: 1px;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.2);
+  overflow: hidden;
+}
+
+.nzn-scroll-cue__line::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, transparent, var(--accent) 60%, #ffffff);
+  animation: nzn-cue-drop 2.2s var(--nzn-ease-inout) infinite;
+}
+
+@keyframes nzn-cue-drop {
+  0%   { transform: translateY(0%); opacity: 0; }
+  20%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { transform: translateY(200%); opacity: 0; }
+}
+
+/* Keep scroll cue clear of hero crimson ticker on index.html */
+body:has(.approach-marquee) .nzn-scroll-cue {
+  bottom: clamp(66px, 9.5vh, 84px);
+}
+
+/* ----------------------------------------------------------
+   ULTRA-MINIMAL STICKY CHAPTER RAIL (Desktop >= 1120px)
+   Japanese editorial progress ticks on right margin
+   ---------------------------------------------------------- */
+.nzn-chapter-rail {
+  position: fixed;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.45s var(--nzn-ease);
+}
+
+.nzn-chapter-rail.is-visible {
+  opacity: 1;
+}
+
+.nzn-chapter-rail__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+  color: rgba(255, 255, 255, 0.36);
+  text-decoration: none;
+  transition: color 0.3s var(--nzn-ease);
+}
+
+.nzn-chapter-rail__item:hover,
+.nzn-chapter-rail__item.is-active {
+  color: #ffffff;
+}
+
+.nzn-chapter-rail__name {
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(10, 10, 10, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0;
+  transform: translateX(6px);
+  pointer-events: none;
+  transition: opacity 0.3s var(--nzn-ease), transform 0.3s var(--nzn-ease);
+  white-space: nowrap;
+}
+
+.nzn-chapter-rail:hover .nzn-chapter-rail__item.is-active .nzn-chapter-rail__name,
+.nzn-chapter-rail__item:hover .nzn-chapter-rail__name,
+.nzn-chapter-rail__item:focus-visible .nzn-chapter-rail__name {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.nzn-chapter-rail__tick {
+  display: block;
+  width: 12px;
+  height: 1px;
+  background: currentColor;
+  transform-origin: right center;
+  transition: width 0.35s var(--nzn-ease), background-color 0.35s var(--nzn-ease), height 0.35s var(--nzn-ease);
+}
+
+.nzn-chapter-rail__item.is-active .nzn-chapter-rail__tick {
+  width: 22px;
+  height: 2px;
+  background: var(--accent);
+}
+
+/* ----------------------------------------------------------
+   SCROLL-SCRUBBED MARQUEE WRAPPERS (no overflow!)
+   ---------------------------------------------------------- */
+.nzn-scrub-strip {
+  will-change: transform;
+}
+
+.approach-marquee__scrub {
+  will-change: transform;
+}
+
+.marquee-row__scrub {
+  will-change: transform;
+}
+
+/* ----------------------------------------------------------
+   IMAGE CLIP-PATH REVEAL + INNER SCALE PARALLAX
+   Composited independently so hover zoom remains silky smooth
+   ---------------------------------------------------------- */
+.nzn-img-wrap {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  will-change: clip-path, opacity;
+}
+
+.gallery-card__media .nzn-img-wrap img {
+  will-change: transform;
+  transform-origin: center center;
+}
+
+/* Preserve existing hover scale cleanly on wrapper instead of fighting GSAP image scale */
+.gallery-card:hover .gallery-card__media .nzn-img-wrap {
+  transform: scale(1.03);
+  transition: transform 0.45s var(--nzn-ease);
+}
+
+.gallery-card .gallery-card__media .nzn-img-wrap {
+  transition: transform 0.45s var(--nzn-ease);
+}
+
+.gallery-card:hover .gallery-card__media img {
+  transform: none;
+}
+
+/* ----------------------------------------------------------
+   STICKY STORYTELLING HELPERS (Desktop only)
+   ---------------------------------------------------------- */
+@media (min-width: 1024px) {
+  .portfolio-gallery .gallery-filters.is-nzn-sticky {
+    position: sticky;
+    top: 76px;
+    z-index: 15;
+    padding: 10px 12px;
+    margin-inline: -12px;
+    border-radius: 999px;
+    background: rgba(8, 8, 8, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+    width: fit-content;
+    max-width: calc(100% + 24px);
+    transition: border-color 0.35s var(--nzn-ease), box-shadow 0.35s var(--nzn-ease);
+  }
+
+  /* Thinking section subtle scroll-linked step focus */
+  .approach-card.is-story-dim {
+    opacity: 0.42;
+    transform: translateY(6px);
+  }
+
+  .approach-card.is-story-active {
+    opacity: 1;
+    border-color: rgba(242, 45, 68, 0.65);
+    box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(242, 45, 68, 0.2);
+  }
+
+  .approach-card {
+    transition: opacity 0.45s var(--nzn-ease), transform 0.45s var(--nzn-ease), border-color 0.35s var(--nzn-ease), box-shadow 0.35s var(--nzn-ease);
+  }
+}
+
+/* Sticky horizontal progress accent under process accordion */
+.nzn-process-track {
+  position: relative;
+  width: 100%;
+  height: 1px;
+  margin-bottom: 0;
+  background: rgba(255, 255, 255, 0.14);
+  overflow: hidden;
+}
+
+.nzn-process-track__fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), #ffffff);
+  transform-origin: left center;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+/* Subtle section-level transition hint for filter switch */
+.gallery-card.is-filter-enter {
+  will-change: transform, opacity;
+}
+
+/* ----------------------------------------------------------
+   PURE REEL FORMAT POLISH (work.html #reels-showcase)
+   Hides player buttons & corner badge by default so reels play
+   clean edge-to-edge 9:16; reveals subtle controls on hover/focus.
+   ---------------------------------------------------------- */
+.reel-card.is-active .reel-card__controls,
+.reel-card.is-active .reel-card__badge {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.28s var(--nzn-ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .reel-card.is-active:hover .reel-card__controls,
+  .reel-card.is-active:focus-within .reel-card__controls,
+  .reel-card.is-active:hover .reel-card__badge,
+  .reel-card.is-active:focus-within .reel-card__badge {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+
+/* Always show pause icon briefly when user explicitly taps to pause */
+.reel-card.is-active.is-paused .reel-card__controls {
+  opacity: 0.92;
+  pointer-events: auto;
+}
+
+/* Ensure center video always fills edge-to-edge with zero letterbox bars */
+.reel-card__video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* ----------------------------------------------------------
+   RESPONSIVE ADJUSTMENTS
+   ---------------------------------------------------------- */
+@media (max-width: 1120px) {
+  .nzn-chapter-rail {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .nzn-scroll-cue {
+    display: none;
+  }
+
+  .nzn-progress {
+    height: 2px;
+  }
+}
+
+/* ----------------------------------------------------------
+   REDUCED MOTION ACCESSIBILITY
+   ---------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .nzn-progress,
+  .nzn-scroll-cue,
+  .nzn-chapter-rail,
+  .nzn-process-track {
+    display: none !important;
+  }
+
+  .nzn-mask-line,
+  .nzn-mask-line--inline {
+    overflow: visible !important;
+  }
+
+  .nzn-mask-inner,
+  .nzn-img-wrap,
+  .gallery-card__media .nzn-img-wrap img,
+  .deco-bg-text,
+  #sequence {
+    transform: none !important;
+    clip-path: none !important;
+    opacity: 1 !important;
+    will-change: auto !important;
+  }
+}
